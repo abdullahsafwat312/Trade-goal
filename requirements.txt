@@ -1,0 +1,5 @@
+requests
+tradingview-ta
+gspread
+google-auth
+yfinance
